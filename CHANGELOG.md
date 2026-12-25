@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- Find all code that uses a table, structure or string, not only code that refers to its first byte. `procedure_references` takes a `size` in bytes for incoming references (`--size` in the CLI) and keeps the exact target of each one. Ghidra only. [#8569](https://github.com/morluto/rea/issues/8569).
 - Stop building an MCP summary if the request is cancelled after its producer finishes. The completed Evidence remains recoverable. [#1065](https://github.com/morluto/rea/issues/1065).
 
 - Require an observed OS build for the rollback fixture verifier to pass. A blank build leaves the file and process cleanup results available. [#382](https://github.com/morluto/rea/issues/382).
